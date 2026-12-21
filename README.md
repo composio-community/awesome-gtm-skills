@@ -47,6 +47,7 @@ Find the right accounts and people, then walk in knowing something.
 | ⚡ [`apollo-lead-gen`](.claude/skills/apollo-lead-gen/SKILL.md) | Source a targeted prospect list by ICP filters (Apollo) |
 | ⚡ [`linkedin-prospect-research`](.claude/skills/linkedin-prospect-research/SKILL.md) | One-page pre-outreach briefs (LinkedIn + web) |
 | ⚡ [`hubspot-lead-enrichment`](.claude/skills/hubspot-lead-enrichment/SKILL.md) | Fill missing CRM fields on contacts & companies (HubSpot) |
+| [`company-source-review`](company-source-review/SKILL.md) | Flag partner and ambiguous organization records before CRM enrichment |
 
 ### Outbound & Outreach
 
